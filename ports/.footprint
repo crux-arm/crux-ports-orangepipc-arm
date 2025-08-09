@@ -9,6 +9,7 @@ drwxr-xr-x	root/root	etc/ports/drivers/
 -rw-r--r--	root/root	etc/ports/opt-arm.rsync
 -rw-r--r--	root/root	etc/ports/opt.pub
 -rw-r--r--	root/root	etc/ports/opt.rsync
+-rw-r--r--	root/root	etc/ports/orangepipc-arm.pub
 -rw-r--r--	root/root	etc/ports/orangepipc-arm.rsync
 -rw-r--r--	root/root	etc/ports/xorg-arm.rsync
 -rw-r--r--	root/root	etc/ports/xorg.pub

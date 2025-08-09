@@ -1,0 +1,18 @@
+untrusted comment: verify with /etc/ports/orangepipc-arm.pub
+RWQbT9ewI8AMQYcQTsOWnE6l3EJfb5YgG6UEvAF3tVDbfYYmqRmAf20I9NtGU76tkZiBz60FnrMg55TEoPXAwT4WX06lamYOGQ0=
+SHA256 (Pkgfile) = 9ee1cb847b3659f382f25fbea0e647ebde83d0012cf8540f1d9976886d9b16bb
+SHA256 (.footprint) = d9683a9c68298c790102f571a2113d5c7c9dc0c4e49cfda514ce6e1fab9be5b0
+SHA256 (ports-1.6.tar.gz) = 8b2ba48e7440f4a71fa1c9c480a1212ce87c623e1d33121eb660829ba294ca94
+SHA256 (core.pub) = 5a08b7f21fb1768b9e639da0b768edb536de0590b75e663dab6d185617613791
+SHA256 (opt.pub) = 4711f488546c38cdec792c1f16b3bf7c4db0c7dc0c3cdab0ecdd85e2c7247ae5
+SHA256 (xorg.pub) = 5db27d455f658ea8a6c7ae9aac601d66e74cedff5dd497910fd1ffead08e5237
+SHA256 (contrib.pub) = cae797c624547b5ffb643f4cdf60d83a7cc28081f5929b882d48085085d76190
+SHA256 (core.rsync) = 7fd99edf8e87ebbaaa4cdf63afab751042fe5959c873461d9b9a5cee05c92104
+SHA256 (opt.rsync) = 79c099562c72e68d2403a453da9161cebbc2088d2c6beb7887df30154ce0077a
+SHA256 (xorg.rsync) = 913dd3d8fc35eb632dd51fa9e25330f0832389632554686633159c8f6fb18cfe
+SHA256 (contrib.rsync.inactive) = 634d5cac8beb29af2a7825b092b33a4b10c8b70b94877b2866c8c416c0e5c902
+SHA256 (core-arm.rsync) = f6ff6a550b3d07ffd5c372446785d2e1209b95c3949e551e3782250cfc7c59c1
+SHA256 (opt-arm.rsync) = c0178f49b64215d4fbeb86f658fdbef0a0c4a7baafb6e9b59ecfa2c635d6f4b4
+SHA256 (xorg-arm.rsync) = 44bbbb58ed0fb5dbcd03531cd3b31ea49c003b57aa1ae69bed5dcdd730072ee6
+SHA256 (orangepipc-arm.rsync) = 5d82847a813d5be7bb5cacfcdc200134f6ee514e97e4388bb7f655be290b51fe
+SHA256 (orangepipc-arm.pub) = 5ebb3ecb243cb2f86b394755b1eed2ab067495cb3028dc2cd0f397a14ae0938a
